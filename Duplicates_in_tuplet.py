@@ -6,3 +6,9 @@ for elem in tup:
 
 print(duplicates)    # outputs: 4
 
+
+#---------------------------------------------------
+#ANOTHER METHOD - with func tup.count(2)
+#---------------------------------------------------
+
+#duplicates=tup.count(2) -> with this we don't need a for loop and a counting variable
